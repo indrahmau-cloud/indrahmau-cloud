@@ -1,12 +1,12 @@
 
 <div align="center">
   <img height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDg5YTkybG1mb3R4Nm13cmVibDV5MW5wZXoyc3d5ZW44OWltNjExOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PkAMDssrf36PTuu9j9/giphy.gif" />
-</div> <br>
+</div> 
 
 
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=rahulmaurya&theme=github-dark&border_radius=8" />
+  <img src="https://streak-stats.demolab.com?user=rahulmaurya&theme=github-dark&border_radius=8" /> <br>
 
   <a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="25"/>
