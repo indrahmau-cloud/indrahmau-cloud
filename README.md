@@ -1,91 +1,65 @@
+<h1 align="center">Rahul Maurya</h1>
 
-<div align="center">
-  <img height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDg5YTkybG1mb3R4Nm13cmVibDV5MW5wZXoyc3d5ZW44OWltNjExOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PkAMDssrf36PTuu9j9/giphy.gif" />
-</div> 
+<p align="center">
+  <b>Cybersecurity Student &nbsp;|&nbsp; Blue Team &nbsp;|&nbsp; Linux</b><br>
+  Computer Science student based in India 🇮🇳
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28"/></a>
+  <a href="mailto:ind.rahmau@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28"/></a>
+  <a href="https://x.com/RahmauInd"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" height="28"/></a>
+  <a href="https://youtube.com/@stranger-q4z"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="28"/></a>
+  <a href="https://www.instagram.com/_rahul_.0211"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28"/></a>
+</p>
 
+---
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=rahulmaurya&theme=github-dark&border_radius=8" /> <br>
+## About
 
-  <a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="25"/>
-  </a>
-  <a href="https://youtube.com/@stranger-q4z?si=bi2Dv__x49edCeCM">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&color=FF0000&logoColor=white&style=for-the-badge" height="25"/>
-  </a>
-  <a href="https://x.com/RahmauInd">
-    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&color=1DA1F2&logoColor=white&style=for-the-badge" height="25"/>
-  </a>
-  <a href="https://www.instagram.com/_rahul_.0211?igsh=dmcwczcxdGw3NzE3">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&color=E4405F&logoColor=white&style=for-the-badge" height="25"/>
-  </a>
-</div>
- 
+I'm a Computer Science student focused on defensive security (Blue Team) and Linux. I build hands-on skills through projects, labs and CTFs, and I'm open to internships, collaborations and learning opportunities in cybersecurity.
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=rahulmaurya.rahulmaurya" />
-</div>
+## What I'm working on
 
+- 🔐 **PSIMS**: a password security and identity management system with authentication, MFA, role-based access control and audit logging (Node.js, Express, MongoDB, React)
+- 📚 Learning Kali Linux, networking fundamentals and Python for security
+- 🛠 Practicing C, C++, C# and Git
+- 🏁 Exploring open-source projects and CTF challenges
 
-<h1 align="center" style="color:#00ff9c;">
-👾 Rahul Maurya | Cybersecurity • Programmer
-</h1>
+## Tech stack
 
-<h3 align="left">👨‍💻 About Me</h3>
+**Languages**
 
-<div  style="background-color:#0d1117; padding:15px; border-radius:12px; color:#c9d1d9;">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36"/>
 
-I'm a Computer Science student from India 🇮🇳<br><br>
-- 🔭 Interested in Cybersecurity,Blue Team  & Linux<br>
-- 📚 Currently learning Kali Linux, Networking & Python<br>
-- 🛠 Practicing C, C++, C#, Python & Git<br>
-- 🎮 Gamer who enjoys strategy & competitive games<br>
-- ⚡ In my free time, I explore open-source projects, CTFs & gaming
-</div>
+**Web**
 
-###
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36"/>
 
-<h3 align="left">🛠 Languages & Tools</h3>
+**Databases**
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40"/>
-  <img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="36"/>
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40"/>
-  <img width="12"/>
+**Tools & platforms**
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40"/>
-  <img width="12"/>
-  <!-- Web -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
-<img width="12"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
-<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36"/>
 
-<!-- Databases -->
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="40"/>
-<img width="12"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" height="40"/>
-<img width="12"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40"/>
+## Featured projects
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/>
-  <img width="12"/>
+| Project | Description |
+|---------|-------------|
+| **PSIMS** | Password security and identity management system with MFA, RBAC and audit logs |
+| _Add project_ | _One line on what it does and the tech used_ |
+| _Add project_ | _One line on what it does and the tech used_ |
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40"/>
-  <img width="12"/>
+## Contact
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
-  <img width="12"/>
-  
-  <img src="https://img.icons8.com/ios-filled/50/ffffff/github.png"
-       height="40" style="margin:10px;" />
-
-
-<div>
-  For any Type of query mail me in : <a>ind.rahmau@gamil.com</a>
-</div>
-
-
-
+📧 [ind.rahmau@gmail.com](mailto:ind.rahmau@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/rahul-maurya-081a4b37b)
