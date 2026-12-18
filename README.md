@@ -1,111 +1,91 @@
-# Rahul Maurya
 
 <div align="center">
+  <img height="150" src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDg5YTkybG1mb3R4Nm13cmVibDV5MW5wZXoyc3d5ZW44OWltNjExOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PkAMDssrf36PTuu9j9/giphy.gif" />
+</div> 
 
-### Aspiring Cybersecurity Analyst | Blue Team | SOC Operations
 
-**Computer Science Student | India 🇮🇳**
-
-<a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://github.com/rahulmaurya"><img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/></a>
-<a href="https://youtube.com/@stranger-q4z"><img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" alt="YouTube"/></a>
-<a href="https://x.com/RahmauInd"><img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x" alt="X"/></a>
-<a href="https://www.instagram.com/_rahul_.0211/"><img src="https://img.shields.io/badge/Instagram-Follow-purple?style=for-the-badge&logo=instagram" alt="Instagram"/></a>
-
-</div>
-
----
-
-## 👨‍💻 About Me
-
-Computer Science student passionate about cybersecurity, Blue Team operations, and defensive security.
-
-- 🔐 Cybersecurity and SOC Operations
-- 🛡️ Threat Detection and Security Monitoring
-- 🐧 Linux and Networking
-- 🐍 Python Programming
-- 🔍 CTF Challenges and Security Labs
-
----
-
-## 🛠️ Technical Skills
-
-**Programming Languages**
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C"/> <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-
-**Cybersecurity Tools**
-
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=flat-square" alt="Nmap"/> <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/> <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite"/> <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk"/> <img src="https://img.shields.io/badge/Wazuh-3B82F6?style=flat-square" alt="Wazuh"/>
-
-**Operating Systems & Tools**
-
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/> <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white" alt="Kali Linux"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-
----
-
-## 🚀 Projects
-
-| Project | Status |
-|---|---|
-| Password Strength Checker | Planned |
-| Phishing URL Detector | Planned |
-| Network Traffic Analyzer | Learning |
-| Security Log Analysis Lab | Learning |
-| Python Security Automation | Planned |
-
-**Explore my work:** [View GitHub Repositories](https://github.com/rahulmaurya?tab=repositories)
-
----
-
-## 🏆 Cybersecurity Practice
-
-- [TryHackMe](https://tryhackme.com/)
-- [OverTheWire Bandit](https://overthewire.org/wargames/bandit/)
-- [picoCTF](https://picoctf.org/)
-- [Hack The Box](https://www.hackthebox.com/)
-
----
-
-## 📚 Currently Learning
-
-- SOC Fundamentals
-- SIEM and Log Analysis
-- Windows Event Logs
-- Threat Detection
-- Incident Response
-- Python for Cybersecurity
-
----
-
-## 📊 GitHub Analytics
 
 <div align="center">
+  <img src="https://streak-stats.demolab.com?user=rahulmaurya&theme=github-dark&border_radius=8" /> <br>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rahulmaurya&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=rahulmaurya&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph.svg" />
-  <img width="100%" src="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Streak Graph" />
-</picture>
-
+  <a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&color=0077B5&logoColor=white&style=for-the-badge" height="25"/>
+  </a>
+  <a href="https://youtube.com/@stranger-q4z?si=bi2Dv__x49edCeCM">
+    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&color=FF0000&logoColor=white&style=for-the-badge" height="25"/>
+  </a>
+  <a href="https://x.com/RahmauInd">
+    <img src="https://img.shields.io/static/v1?message=Twitter&logo=twitter&color=1DA1F2&logoColor=white&style=for-the-badge" height="25"/>
+  </a>
+  <a href="https://www.instagram.com/_rahul_.0211?igsh=dmcwczcxdGw3NzE3">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&color=E4405F&logoColor=white&style=for-the-badge" height="25"/>
+  </a>
 </div>
-
----
-
-## 🤝 Connect With Me
+ 
 
 <div align="center">
-
-<a href="mailto:ind.rahmau@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-
-<a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-
-**Email:** ind.rahmau@gmail.com
-
-*Continuous Learning | Practical Security | Responsible Computing*
-
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=rahulmaurya.rahulmaurya" />
 </div>
+
+
+<h1 align="center" style="color:#00ff9c;">
+👾 Rahul Maurya | Cybersecurity • Programmer
+</h1>
+
+<h3 align="left">👨‍💻 About Me</h3>
+
+<div  style="background-color:#0d1117; padding:15px; border-radius:12px; color:#c9d1d9;">
+
+I'm a Computer Science student from India 🇮🇳<br><br>
+- 🔭 Interested in Cybersecurity,Blue Team  & Linux<br>
+- 📚 Currently learning Kali Linux, Networking & Python<br>
+- 🛠 Practicing C, C++, C#, Python & Git<br>
+- 🎮 Gamer who enjoys strategy & competitive games<br>
+- ⚡ In my free time, I explore open-source projects, CTFs & gaming
+</div>
+
+###
+
+<h3 align="left">🛠 Languages & Tools</h3>
+
+<div align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40"/>
+  <img width="12"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40"/>
+  <img width="12"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40"/>
+  <img width="12"/>
+  <!-- Web -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/>
+<img width="12"/>
+
+<!-- Databases -->
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" height="40"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original-wordmark.svg" height="40"/>
+<img width="12"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="40"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/>
+  <img width="12"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40"/>
+  <img width="12"/>
+
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40"/>
+  <img width="12"/>
+  
+  <img src="https://img.icons8.com/ios-filled/50/ffffff/github.png"
+       height="40" style="margin:10px;" />
+
+
+<div>
+  For any Type of query mail me in : <a>ind.rahmau@gamil.com</a>
+</div>
+
+
+
