@@ -1,6 +1,6 @@
 # Rahul Maurya
 
-\<div align="center">
+<div align="center">
 
 &#x20; \<img src="[https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDg5YTkybG1mb3R4Nm13cmVibDV5MW5wZXoyc3d5ZW44OWltNjExOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PkAMDssrf36PTuu9j9/giphy.gif](https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExZDg5YTkybG1mb3R4Nm13cmVibDV5MW5wZXoyc3d5ZW44OWltNjExOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PkAMDssrf36PTuu9j9/giphy.gif)" width="150" alt="Cybersecurity animation"/>
 
