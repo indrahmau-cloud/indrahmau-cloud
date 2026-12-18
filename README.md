@@ -12,7 +12,21 @@
 
 &#x20; \<br/>
 
-&#x20; \<a href="[https://www.linkedin.com/in/rahul-maurya-081a4b37b/](https://www.linkedin.com/in/rahul-maurya-081a4b37b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>   \</a>   \<a href="[https://github.com/rahulmaurya](https://github.com/rahulmaurya)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>   \</a>   \<a href="[https://youtube.com/@stranger-q4z](https://youtube.com/@stranger-q4z)">     \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube"/>   \</a>   \<a href="[https://x.com/RahmauInd](https://x.com/RahmauInd)">     \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" alt="X"/>   \</a>   \<a href="[https://www.instagram.com/\_rahul\_.0211/](https://www.instagram.com/_rahul_.0211/)">     \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>   \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/rahul-maurya-081a4b37b/](https://www.linkedin.com/in/rahul-maurya-081a4b37b/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/rahulmaurya](https://github.com/rahulmaurya)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://youtube.com/@stranger-q4z](https://youtube.com/@stranger-q4z)">
+&#x20;   \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge\&logo=youtube\&logoColor=white)" alt="YouTube"/>
+&#x20; \</a>
+&#x20; \<a href="[https://x.com/RahmauInd](https://x.com/RahmauInd)">
+&#x20;   \<img src="[https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white](https://img.shields.io/badge/X-000000?style=for-the-badge\&logo=x\&logoColor=white)" alt="X"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.instagram.com/\_rahul\_.0211/](https://www.instagram.com/_rahul_.0211/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram"/>
+&#x20; \</a>
 
 \<br/>\<br/>
 
@@ -31,7 +45,7 @@ I enjoy understanding how systems work, investigating security-related challenge
 - 🔐 Interested in Cybersecurity, Blue Team and SOC Operations.
 - 🛡️ Exploring Security Monitoring, Threat Detection and Incident Response.
 - 🐧 Learning Linux, Kali Linux and Computer Networking.
-- 🐍 Practicing Python, C, C++, C# and SQL.
+- 🐍 Practicing Python, C, C++, Java and SQL.
 - 🔍 Solving CTF challenges and hands-on cybersecurity labs.
 - 🚀 Exploring open-source projects and security automation.
 
@@ -54,37 +68,46 @@ I enjoy understanding how systems work, investigating security-related challenge
 
 ### Programming Languages
 
-
-
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge\&logo=c\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/>
+\</p>
 
 ### Web Technologies
 
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>
+\</p>
 
 ### Databases
 
-
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/SQL-003B57?style=for-the-badge\&logo=databricks\&logoColor=white)"/>
+\</p>
 
 ### Operating Systems & Development Tools
 
-
-
-
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>
+\</p>
 
 ### Cybersecurity Tools
 
-
-
-
-\
-
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge\&logo=linux\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white](https://img.shields.io/badge/Splunk-000000?style=for-the-badge\&logo=splunk\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Wazuh-3B82F6?style=for-the-badge&logoColor=white](https://img.shields.io/badge/Wazuh-3B82F6?style=for-the-badge\&logoColor=white)"/>
+\</p>
 
 ---
 
@@ -168,17 +191,17 @@ I'm open to connecting with cybersecurity enthusiasts, developers, students, and
 
 \<div align="center">
 
-&#x20; \<a href="[https://mail.google.com/mail/?view=cm&to=ind.rahmau@gmail.com](https://mail.google.com/mail/?view=cm\&to=ind.rahmau@gmail.com)">     \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email Rahul"/>   \</a>
+\<a href="[https://mail.google.com/mail/?view=cm&to=ind.rahmau@gmail.com](https://mail.google.com/mail/?view=cm\&to=ind.rahmau@gmail.com)">   \<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email Rahul"/> \</a>
 
 \<br/>\<br/>
 
 **Email:** [ind.rahmau@gmail.com](mailto\:ind.rahmau@gmail.com)
 
-&#x20; \<br/>
+\<br/>
 
-&#x20; \<a href="[https://www.linkedin.com/in/rahul-maurya-081a4b37b/](https://www.linkedin.com/in/rahul-maurya-081a4b37b/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-&#x20; \</a>
+\<a href="[https://www.linkedin.com/in/rahul-maurya-081a4b37b/](https://www.linkedin.com/in/rahul-maurya-081a4b37b/)">
+&#x20; \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
 
 \<br/>\<br/>
 
