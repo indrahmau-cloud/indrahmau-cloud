@@ -36,31 +36,6 @@
 
 </div>
 
-## 🚀 Featured Project
-
-<table>
-<tr>
-<td>
-
-### 🔐 PSIMS
-**Password Security & Identity Management System**
-
-A full-stack platform for secure authentication and administration.
-
-- Multi-factor authentication (MFA) and OAuth sign-in
-- Role-based access control (RBAC)
-- Audit logging and admin dashboard
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
-
-</td>
-</tr>
-</table>
-
 ## 📊 GitHub Stats
 
 <div align="center">
