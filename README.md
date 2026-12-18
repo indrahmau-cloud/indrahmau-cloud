@@ -7,7 +7,7 @@
 **Computer Science Student | India 🇮🇳**
 
 <a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/></a>
-<a href="https://github.com/indrahmau-cloud"><img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/></a>
+<a href="https://github.com/rahulmaurya"><img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" alt="GitHub"/></a>
 <a href="https://youtube.com/@stranger-q4z"><img src="https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube" alt="YouTube"/></a>
 <a href="https://x.com/RahmauInd"><img src="https://img.shields.io/badge/X-Follow-black?style=for-the-badge&logo=x" alt="X"/></a>
 <a href="https://www.instagram.com/_rahul_.0211/"><img src="https://img.shields.io/badge/Instagram-Follow-purple?style=for-the-badge&logo=instagram" alt="Instagram"/></a>
@@ -54,7 +54,7 @@ Computer Science student passionate about cybersecurity, Blue Team operations, a
 | Security Log Analysis Lab | Learning |
 | Python Security Automation | Planned |
 
-**Explore my work:** [View GitHub Repositories](https://github.com/indrahmau-cloud?tab=repositories)
+**Explore my work:** [View GitHub Repositories](https://github.com/rahulmaurya?tab=repositories)
 
 ---
 
@@ -82,16 +82,14 @@ Computer Science student passionate about cybersecurity, Blue Team operations, a
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=indrahmau-cloud&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rahulmaurya&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=indrahmau-cloud&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
-
-<br/><br/>
+<img width="49%" src="https://streak-stats.demolab.com?user=rahulmaurya&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/indrahmau-cloud/indrahmau-cloud/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/indrahmau-cloud/indrahmau-cloud/output/pacman-contribution-graph.svg" />
-  <img width="100%" alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/indrahmau-cloud/indrahmau-cloud/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Streak Graph" />
 </picture>
 
 </div>
