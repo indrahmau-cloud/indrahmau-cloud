@@ -86,7 +86,11 @@ Computer Science student passionate about cybersecurity, Blue Team operations, a
 
 <img width="49%" src="https://streak-stats.demolab.com?user=rahulmaurya&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rahulmaurya&bg_color=0d1117&color=00ff9c&line=00ff9c&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/rahulmaurya/rahulmaurya/output/pacman-contribution-graph-dark.svg" alt="Pac-Man Contribution Streak Graph" />
+</picture>
 
 </div>
 
