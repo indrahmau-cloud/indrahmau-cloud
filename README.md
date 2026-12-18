@@ -1,65 +1,52 @@
-<h1 align="center">Rahul Maurya</h1>
+# Rahul Maurya
 
-<p align="center">
-  <b>Cybersecurity Student &nbsp;|&nbsp; Blue Team &nbsp;|&nbsp; Linux</b><br>
-  Computer Science student based in India 🇮🇳
-</p>
+**Cybersecurity Student · Blue Team · Linux**
+Computer Science student based in India
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="28"/></a>
-  <a href="mailto:ind.rahmau@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28"/></a>
-  <a href="https://x.com/RahmauInd"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" height="28"/></a>
-  <a href="https://youtube.com/@stranger-q4z"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" height="28"/></a>
-  <a href="https://www.instagram.com/_rahul_.0211"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28"/></a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-maurya-081a4b37b)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ind.rahmau@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/RahmauInd)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@stranger-q4z)
 
 ---
 
-## About
+## Summary
 
-I'm a Computer Science student focused on defensive security (Blue Team) and Linux. I build hands-on skills through projects, labs and CTFs, and I'm open to internships, collaborations and learning opportunities in cybersecurity.
+Computer Science student specializing in defensive security and Linux. I build practical skills through hands-on projects, lab environments and CTF challenges. I am looking for internship and collaboration opportunities in cybersecurity.
 
-## What I'm working on
+## Focus Areas
 
-- 🔐 **PSIMS**: a password security and identity management system with authentication, MFA, role-based access control and audit logging (Node.js, Express, MongoDB, React)
-- 📚 Learning Kali Linux, networking fundamentals and Python for security
-- 🛠 Practicing C, C++, C# and Git
-- 🏁 Exploring open-source projects and CTF challenges
+- **Defensive security:** monitoring, detection and hardening (Blue Team)
+- **Linux and networking:** administration, Kali Linux, network fundamentals
+- **Secure software:** authentication, access control and audit logging
 
-## Tech stack
+## Featured Project
 
-**Languages**
+### PSIMS: Password Security and Identity Management System
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="36"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="36"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="36"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="36"/>
+Full-stack application for secure user authentication and administration.
 
-**Web**
+- Multi-factor authentication (MFA) and OAuth sign-in
+- Role-based access control (RBAC)
+- Audit logging and admin dashboard
+- **Stack:** Node.js, Express, MongoDB, React, Tailwind CSS
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="36"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="36"/>
+## Technical Skills
 
-**Databases**
+| Category | Technologies |
+|----------|--------------|
+| Languages | C, C++, C#, Python, JavaScript |
+| Web | HTML, CSS, React, Node.js |
+| Databases | MySQL, PostgreSQL, SQLite, MongoDB |
+| Security and Systems | Linux, Kali Linux, Networking, Git |
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="36"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="36"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="36"/>
+## Currently Learning
 
-**Tools & platforms**
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="36"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="36"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="36"/>
-
-## Featured projects
-
-| Project | Description |
-|---------|-------------|
-| **PSIMS** | Password security and identity management system with MFA, RBAC and audit logs |
-| _Add project_ | _One line on what it does and the tech used_ |
-| _Add project_ | _One line on what it does and the tech used_ |
+- Network security and traffic analysis
+- Python for security automation
+- Blue Team tooling and incident response basics
 
 ## Contact
 
-📧 [ind.rahmau@gmail.com](mailto:ind.rahmau@gmail.com) &nbsp;·&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/rahul-maurya-081a4b37b)
+- Email: [ind.rahmau@gmail.com](mailto:ind.rahmau@gmail.com)
+- LinkedIn: [Rahul Maurya](https://www.linkedin.com/in/rahul-maurya-081a4b37b)
