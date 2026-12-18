@@ -15,8 +15,6 @@ Vadodara, Gujarat, India
 Computer Science student at Parul University focused on **Security Operations (SOC)**, **threat detection**, and **defensive security engineering**. I build practical security labs, document CTF walkthroughs, and automate workflows using Linux and Python.
 
 - **Focus Areas:** SIEM & Log Analysis, Incident Response, Network Security, Linux Administration
-- **Community:** Co-host and participant at Null Vadodara cybersecurity meetups
-- **CTFs:** Competed with team **APEX 69** (69th globally, SecLeaf CTF — 21 solves, 4,255 points)
 
 ---
 
