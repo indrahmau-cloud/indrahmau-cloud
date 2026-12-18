@@ -1,52 +1,77 @@
-# Rahul Maurya
+<div align="center">
 
-**Cybersecurity Student · Blue Team · Linux**
-Computer Science student based in India
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00c389&height=200&section=header&text=Rahul%20Maurya&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%E2%80%A2%20Blue%20Team%20%E2%80%A2%20Linux&descSize=18&descAlignY=58" width="100%"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahul-maurya-081a4b37b)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ind.rahmau@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/RahmauInd)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://youtube.com/@stranger-q4z)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00C389&center=true&vCenter=true&width=560&lines=Computer+Science+Student+%F0%9F%87%AE%F0%9F%87%B3;Learning+Defensive+Security+%26+Linux;Building+Secure+Full-Stack+Apps;Open+to+Internships+%26+Collaboration" alt="Typing intro"/>
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/rahul-maurya-081a4b37b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:ind.rahmau@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://x.com/RahmauInd"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="https://youtube.com/@stranger-q4z"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+
+</div>
 
 ---
 
-## Summary
+## 👨‍💻 About Me
 
-Computer Science student specializing in defensive security and Linux. I build practical skills through hands-on projects, lab environments and CTF challenges. I am looking for internship and collaboration opportunities in cybersecurity.
+```text
+> role      : Computer Science Student
+> focus     : Cybersecurity · Blue Team · Linux
+> learning  : Kali Linux, Networking, Python
+> building  : PSIMS — Password Security & Identity Management System
+> status    : Open to internships & collaborations
+```
 
-## Focus Areas
+## 🛠 Tech Stack
 
-- **Defensive security:** monitoring, detection and hardening (Blue Team)
-- **Linux and networking:** administration, Kali Linux, network fundamentals
-- **Secure software:** authentication, access control and audit logging
+<div align="center">
 
-## Featured Project
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,py,js&perline=10" /><br>
+<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,tailwind&perline=10" /><br>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,sqlite&perline=10" /><br>
+<img src="https://skillicons.dev/icons?i=linux,kali,bash,git,github&perline=10" />
 
-### PSIMS: Password Security and Identity Management System
+</div>
 
-Full-stack application for secure user authentication and administration.
+## 🚀 Featured Project
+
+<table>
+<tr>
+<td>
+
+### 🔐 PSIMS
+**Password Security & Identity Management System**
+
+A full-stack platform for secure authentication and administration.
 
 - Multi-factor authentication (MFA) and OAuth sign-in
 - Role-based access control (RBAC)
 - Audit logging and admin dashboard
-- **Stack:** Node.js, Express, MongoDB, React, Tailwind CSS
 
-## Technical Skills
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white"/>
 
-| Category | Technologies |
-|----------|--------------|
-| Languages | C, C++, C#, Python, JavaScript |
-| Web | HTML, CSS, React, Node.js |
-| Databases | MySQL, PostgreSQL, SQLite, MongoDB |
-| Security and Systems | Linux, Kali Linux, Networking, Git |
+</td>
+</tr>
+</table>
 
-## Currently Learning
+## 📊 GitHub Stats
 
-- Network security and traffic analysis
-- Python for security automation
-- Blue Team tooling and incident response basics
+<div align="center">
 
-## Contact
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=github_dark&hide_border=true&border_radius=10" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=github_dark&hide_border=true&border_radius=10" />
 
-- Email: [ind.rahmau@gmail.com](mailto:ind.rahmau@gmail.com)
-- LinkedIn: [Rahul Maurya](https://www.linkedin.com/in/rahul-maurya-081a4b37b)
+</div>
+
+## 📫 Contact
+
+For internships, projects or collaboration, reach me at **[ind.rahmau@gmail.com](mailto:ind.rahmau@gmail.com)** or on [LinkedIn](https://www.linkedin.com/in/rahul-maurya-081a4b37b).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00c389&height=100&section=footer" width="100%"/>
